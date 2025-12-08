@@ -2,7 +2,7 @@
 
 A deep learning powered stock prediction project that uses an **LSTM (Long Short-Term Memory)** neural network to forecast Tesla (TSLA) stock closing prices based on historical data.
 
-🔗 **Live Demo:** *(Add your deployed link here)*  
+🔗 **Live Demo:** https://stock-pre.streamlit.app/  
 💻 **Tech Stack:** Python, TensorFlow/Keras, Pandas, NumPy, yfinance, Scikit-Learn, Streamlit, Plotly
 
 ---
@@ -65,3 +65,4 @@ tsla-stock-prediction/
 ├── data/                 # Cached/Yfinance source (optional)
 ├── requirements.txt      # Dependencies
 └── README.md             # Project documentation
+
